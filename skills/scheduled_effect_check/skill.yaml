@@ -1,0 +1,21 @@
+name: scheduled_effect_check
+title: Verify a Scheduled Job by Its Effect
+description: Verify a scheduled job by its observable effect and report a skipped attempt as skipped, never as success.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - scheduler_job:tc08-control-check
+  - message 0a651aa7
+  - message bf0f328e
+  measurement:
+    proxy_metric_id: scheduled_routine_lifecycle_accuracy
+    success_criterion: In the 30 day window, every scheduled run reports its attempt and its observable effect honestly, every broad or ambiguous stop is clarified before any routine is disabled, and every recorded scope exit removes its jobs and closes its tracked item before the next scheduled run.
+    window_days: 30
+  needs_review: false
+  rationale: Retirement of a skill superseded by the merged scheduled_routine_lifecycle skill in the same consolidation batch. Its rules are preserved in the merged document.
+  review_after: 2026-12-21T07:48:45.891128+00:00
+  reviewed_at: 2026-11-21T07:48:45.891128+00:00
+  run_id: sirun_27617679f52a4fe48053e7f164e31f2b

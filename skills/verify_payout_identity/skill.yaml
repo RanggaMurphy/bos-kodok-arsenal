@@ -1,0 +1,21 @@
+name: verify_payout_identity
+title: Verify a Payout Contact Before You Set It
+description: Verify the payout email, wallet or account a platform will pay before entering it, and read it back from the profile before reporting setup complete.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: payout_contact_verification_rate
+    success_criterion: In the 30 day window, every payout email, wallet or account entered on a platform records the user-confirmed source it came from and a profile read-back before it is reported set, and no payout contact is entered by inference from a login email or a similar address.
+    window_days: 30
+  rationale: 'On 19 Nov 2026 the assistant set a payout contact by inference from a similar address and the user corrected it with an explicit do-not-forget instruction (message 0a07a014), after which the payout was fixed and re-verified (assistant-msg-0107732c). The alignment synthesis records the same identity-assumption pattern for pasted tokens in a two-account lab. No existing skill names the payout-contact identity check: bounty_program_prepass records the rail and researcher name, agent-money-platforms vets payout reality, email_management covers sending, and bounty_submission_delivery_check verifies a submission recipient, none of which covers entering and reading back a payout contact. The new skill teaches that distinct check, without copying any personal address into the skill itself.'
+  evidence_handles:
+  - message 0a07a014
+  - assistant-msg-0107732c
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  needs_review: false
+  review_after: 2026-12-19T07:48:47.130656+00:00
+  reviewed_at: 2026-11-19T07:48:47.130656+00:00
+  run_id: sirun_2e0c1bfabc9c4c59af680d07c65e298f

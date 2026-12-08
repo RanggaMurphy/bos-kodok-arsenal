@@ -1,0 +1,21 @@
+name: verify_offer_terms_official_source
+title: Verify Offer Terms on the Official Source First
+description: Verify entry cost, free entry limits and withdrawal conditions on the official source before recommending a contest, bonus or free offer.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: offer_terms_accuracy
+    success_criterion: In the 30 day window, every recommended contest, bonus or free offer records the official source entry cost, free entry limit and withdrawal conditions before the recommendation, and no offer is called free on secondary sources alone, and any condition that could not be verified on the official source is labelled unverified.
+    window_days: 30
+  rationale: On 2026-11-10 the assistant presented XM Demo Weekly as free with a 25000 dollar weekly pool in assistant-msg-e43739ec-d42c-428d-8b55-5ca11add978a and then corrected itself about 18 minutes later in assistant-msg-740aa57f-d957-bf76-1327-a8dac3f8148d to only 2 free entries followed by 25 dollars per entry plus an unverified 50 dollar combined real account equity condition, advising a check in the Members Area before registering. The correction came before registration so no user harm occurred, but the same session needed closer checking for no deposit bonus terms in assistant-msg-61fe3e91-e5f7-48eb-876d-5d5274bd2c8c, and the alignment synthesis records this as a friction to verify entry cost and withdrawal conditions from the official source before recommending anything. Skill search found no existing skill covering official source verification of promotional terms, and free_mint_onchain_check covers on chain mint leads only. The new skill teaches the distinct reusable method of checking official terms first. Chunk 2 gave no other proposal worthy finding, with 105 terminal failures and cron failures all generic with no named recurring error, no subagent lane turns, and 5 active learned skills so no consolidation is due.
+  evidence_handles:
+  - assistant-msg-e43739ec-d42c-428d-8b55-5ca11add978a
+  - assistant-msg-740aa57f-d957-bf76-1327-a8dac3f8148d
+  - assistant-msg-61fe3e91-e5f7-48eb-876d-5d5274bd2c8c
+  needs_review: false
+  review_after: 2026-12-10T07:53:10.690782+00:00
+  reviewed_at: 2026-11-10T07:53:10.690782+00:00
+  run_id: sirun_6cb979348ec242ef9a9169d92c41721e

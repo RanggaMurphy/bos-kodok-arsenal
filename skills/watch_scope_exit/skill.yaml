@@ -1,0 +1,22 @@
+name: watch_scope_exit
+title: Watch Scope Exit
+description: Stop a scheduled watch and close its tracked item as soon as its asset, lead, or window leaves agent scope.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - goal_e1a0d87f04d7
+  - goal_63b4305bdf6a
+  - message 6a2b6178
+  - message 54283f84
+  measurement:
+    proxy_metric_id: scheduled_routine_lifecycle_accuracy
+    success_criterion: In the 30 day window, every scheduled run reports its attempt and its observable effect honestly, every broad or ambiguous stop is clarified before any routine is disabled, and every recorded scope exit removes its jobs and closes its tracked item before the next scheduled run.
+    window_days: 30
+  needs_review: false
+  rationale: Retirement of a skill superseded by the merged scheduled_routine_lifecycle skill in the same consolidation batch. Its rules are preserved in the merged document.
+  review_after: 2026-12-21T07:48:45.891128+00:00
+  reviewed_at: 2026-11-21T07:48:45.891128+00:00
+  run_id: sirun_27617679f52a4fe48053e7f164e31f2b

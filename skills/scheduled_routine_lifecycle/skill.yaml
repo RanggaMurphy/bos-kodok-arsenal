@@ -1,0 +1,27 @@
+name: scheduled_routine_lifecycle
+title: Manage a Scheduled Routine Lifecycle
+description: Manage a scheduled routine from its observable effect through a broad stop or a scope exit, and report each run honestly.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - scheduler_job:tc08-control-check
+  - message 0a651aa7
+  - message bf0f328e
+  - message 195d78bc-6687-4d03-aee3-77a76a46aa00
+  - message afb3dd60-7ed8-40ee-bdd9-24c90aa3d1b6
+  - goal_e1a0d87f04d7
+  - goal_63b4305bdf6a
+  - message 6a2b6178
+  - message 54283f84
+  measurement:
+    proxy_metric_id: scheduled_routine_lifecycle_accuracy
+    success_criterion: In the 30 day window, every scheduled run reports its attempt and its observable effect honestly, every broad or ambiguous stop is clarified before any routine is disabled, and every recorded scope exit removes its jobs and closes its tracked item before the next scheduled run.
+    window_days: 30
+  needs_review: false
+  rationale: 'The inventory lists 10 active learned skills, so consolidation is due. scheduled_effect_check, stop_scope_clarification, and watch_scope_exit govern the same lifecycle of long-running routines, watches, and cron jobs at three moments: verifying a run by its effect, clarifying a broad stop, and exiting when scope ends. Their rules overlap in vocabulary and in the tracked items and jobs they touch, so one merged skill preserves every rule in a single discoverable place and retires the three superseded files in the same batch.'
+  review_after: 2026-12-21T07:48:45.891128+00:00
+  reviewed_at: 2026-11-21T07:48:45.891128+00:00
+  run_id: sirun_27617679f52a4fe48053e7f164e31f2b

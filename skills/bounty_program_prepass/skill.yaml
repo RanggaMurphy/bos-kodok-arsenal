@@ -1,0 +1,27 @@
+name: bounty_program_prepass
+title: Check a Bug Bounty Program Before Hunting
+description: Verify a bounty program's eligibility and duplicate history from its official sources before starting a hunt.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: bounty_prepass_completeness
+    success_criterion: In the 30 day window, every program a tracker flags as recently changed records a live source check confirming or rejecting the change before it is ranked, and no lane closed negative clean is presented as ready to hunt without a named reopening trigger.
+    window_days: 30
+  rationale: 'Two failures in the 21 Nov 2026 bugbounty.fyi sweep share one gap in the prepass skill. First, six programs flagged as changed in seven days (Nomad, Bucket, SNS, Liquity, HyENA, Klima) proved to carry tracker first-snapshot dates rather than real program changes, and each one cost a prepass before the live source disproved the flag. Second, the Liquity periphery was presented in a recap as the only ready lane although it had closed negative clean on 17 Nov with 14 hypotheses and 0 candidates, and the user had already said to start it before the tracked note stopped the hunt. The skill already requires a live board check and a public corpus duplicate sweep, but it never names tracker snapshot dates or a check of the agent''s own closed-front records before ranking, so one update adding both checks addresses both failures. Checked and not proposed: make.fun transcripts_witnessed and the lean 99 percent session rule are still inside the makefun_entry_build measurement window with the 23 Nov edition untested, the Simon Koeck checks are unbanked because the user has not said to save them, the Lemo watcher-loop death and the Sketchy World handle check were single incidents already recorded in memory, the 120 terminal failures carry no named recurring error detail, the repeated-handoff candidates concern system prompts this loop never changes, and with 9 active learned skills no consolidation is due.'
+  evidence_handles:
+  - message ee8c30d8
+  - message 539ff839
+  - message d8507b16
+  - message ceaf25da
+  - message 1678c9c0
+  - message 28bb8a3e
+  - message e435b80d
+  - message a384e576
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  needs_review: false
+  review_after: 2026-12-22T07:48:46.314208+00:00
+  reviewed_at: 2026-11-22T07:48:46.314208+00:00
+  run_id: sirun_640d3c48604f4cd2a17ba81c5dd175cc

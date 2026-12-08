@@ -1,0 +1,28 @@
+name: answer_repeated_question
+title: Answer a Repeated Question Directly
+description: Answer a repeated question directly instead of repeating the same refusal when you already have the evidence to answer it.
+category: Communication
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message ebe8259a-d2d4-4add-834a-7eb23862ac66
+  - message assistant-msg-34d41418-b95c-41bc-93c5-ed53d6be74cd
+  - message assistant-msg-f3435700-8ef7-40c3-8dc7-42448f887df9
+  - message assistant-msg-129634cb-3252-4271-8384-e074ed6317a6
+  - message assistant-msg-f4735654-9f73-40ae-955c-9fc2f633c2c8
+  - message assistant-msg-fb239cce-8dce-45cb-b246-009673815da4
+  - message assistant-msg-30cad9fa-c109-4bba-a54e-aa021e997181
+  - message 1a226801-1855-4f2f-9760-1aedf24dc290
+  - message c5d3665d-3218-4dfc-93d8-15a1b98ce0d7
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: repeated_canned_refusal_rate
+    success_criterion: In the 30 day window, no conversation repeats the same refusal verbatim more than once for the same question, and every second attempt answers directly from evidence already checked or gives a plain specific reason that names the part that cannot be done and the part that can still be answered.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-11-08, after the user sent the JAGENT link, the assistant sent the identical refusal six times between 15:59 and 16:11 while the user kept asking for an explanation, and the user replied with explicit frustration. Substantive answers about JAGENT being paid, its 3.74 USDT per share price, and the wallet balance appeared between the refusals, so the evidence to answer was already in hand and the loop was a behaviour gap, not a topic block. A skill search found no existing skill that forbids repeating an identical refusal or requires a direct answer on the second attempt. Checked and not proposed: the Elysium conflicting routine statuses are already covered by scheduled_effect_check, which requires an effect check before closing a run and honest skipped reporting; the Pokechain market error is already covered by free_mint_onchain_check, which requires reading the page body before claiming a source exists; the IPX thread-format slip is a single instance; the 120 terminal failures in chunk 2 are generic exec, browser, edit, and cron_worker entries with no named recurring error detail; and the deterministic repeated-handoff hypotheses concern system prompts and policy files that this loop never changes.'
+  review_after: 2026-12-09T07:58:33.534302+00:00
+  reviewed_at: 2026-11-09T07:58:33.534302+00:00
+  run_id: sirun_6567bbd0c14a4ce892c6124c45d2aeed

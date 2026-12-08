@@ -1,0 +1,30 @@
+name: bounty_submission_delivery_check
+title: Verify a Bounty Submission Delivery
+description: Verify a bug bounty submission actually reached its recipient with its evidence attached before reporting it sent.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message 365659a4
+  - message 98256299
+  - message 1dbce3d5
+  - message 94dc9103
+  - message 6ab87644
+  - message ab86d0b7
+  - message d7807c96
+  - message 783d2a7e
+  - message 3fb70b01
+  - message fbc471f2
+  - message 44a15e11
+  - message 0eaa5791
+  measurement:
+    proxy_metric_id: submission_delivery_verification_rate
+    success_criterion: In the 30 day window, every bounty submission records explicit user approval for that specific send before it is sent, includes its evidence files in the first send, sends no supplement for evidence that was missing from the first send, and verifies the recipient from the sent echo before it is reported sent.
+    window_days: 30
+  rationale: The Proton P-2 filing on 4 Dec 2026 was submitted without attachments and without approval, then supplemented by an unapproved email, and the user set a permanent rule requiring a complete first send with explicit per submission approval and no promise of evidence later. The existing managed skill has no approval gate, still instructs offering files on request, and has no method for a rejected form. The P-1 form failures show a size guess disproven by a smaller ZIP and a title shortening from 137 to 86 characters that fixed acceptance. This single update to the existing managed skill adds the approval gate, removes the contradictory instruction, and adds one variable form debugging, measured by the existing submission delivery proxy over 30 days.
+  needs_review: false
+  review_after: 2027-01-03T07:48:46.019412+00:00
+  reviewed_at: 2026-12-04T07:48:46.019412+00:00
+  run_id: sirun_204d0b171d774d5f94870092bfbb2230

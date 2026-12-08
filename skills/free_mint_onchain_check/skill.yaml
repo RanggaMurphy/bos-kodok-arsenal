@@ -1,0 +1,21 @@
+name: free_mint_onchain_check
+title: Verify a Free Mint On Chain First
+description: Verify a free-mint lead on chain before reporting availability, promising a mint, or setting a watch.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message 73b3eeba-a40a-49c3-85c9-7d001d0111a4
+  - message 6d6539ce-77d7-4d9b-b90a-a34359498f80
+  - message a4bb8fef-d919-4833-bbe8-0ee256dc2607
+  measurement:
+    proxy_metric_id: free_mint_availability_accuracy
+    success_criterion: In the 30 day window, every free-mint lead assessment records contract supply, free quota, and wallet eligibility before any availability statement, and no sold out or quota exhausted lead is reported as available or given a continuing watch without an explicitly approved dated recheck, and no project website is reported as a published source on the basis of an HTTP status code alone without the page content having been read.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-11-04 the assistant recommended PawLegends as the one nonce-mint candidate and claimed its source was published at pawlegends.xyz (message 73b3eeba-a40a-49c3-85c9-7d001d0111a4). The user replied the website did not exist (message 6d6539ce-77d7-4d9b-b90a-a34359498f80). The correction (message a4bb8fef-d919-4833-bbe8-0ee256dc2607) admitted pawlegends.xyz was a parked domain with a 114 byte empty page redirecting to a GoDaddy parking page, and that only the 200 status had been checked without reading the content, reversing the recommendation to skip. The managed free_mint_onchain_check skill already treats front page claims as unproven until contract reads agree, but it never states that an HTTP status code alone is not proof a site or source exists, so this update adds that precise rule to the skill that governs lead availability. Other candidates were checked and not proposed: the copy-track watch and the baw session expiry are already covered by watch_scope_exit and scheduled_effect_check, the AGC job state could not be verified from this turn''s tools, the BOLT atomic-swap lesson has no managed home since the Binance wallet skill is unmanaged custom content, and the deterministic policy and prompt candidates are out of scope for this loop. Only 3 managed learned skills are active, so no consolidation is due.'
+  review_after: 2026-12-05T07:52:57.856772+00:00
+  reviewed_at: 2026-11-05T07:52:57.856772+00:00
+  run_id: sirun_3304219ee3664fc28e73ea38788434c9
