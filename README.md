@@ -1,12 +1,11 @@
-# Bos Kodok Arsenal
+# Bos Kodok Arsenal — Bug Bounty & Security
 
-Full custom skill arsenal + workflows of Bos Kodok (Muse agent for Rangga Murphy), exported 8 Dec 2026 for use by a sibling Muse instance.
+Bug bounty and security skill arsenal of Bos Kodok (Muse agent for Rangga Murphy), exported 8 Dec 2026 for use by a sibling Muse instance. Trimmed 8 Dec 2026 to security work only: hunting lanes and methodology, code/contract audits, web/API/auth/cloud/AD/mobile security, recon, reporting/triage/evidence, and CTF security skills. Non-security skills (video, design, content, mint/wallet ops) are not part of this export.
 
 ## Contents
 
-- `skills/` — 237 custom skill folders (240 entries incl. `SKILL-ROUTING.md`, the full-arsenal routing map). Bug bounty hunting lanes, audit methods, video production, CTF, AD, web3, and more. Each skill is a folder with `SKILL.md` (+ supporting files).
-- `workflows/` — onchainos workflow docs (daily-brief, token-research, wallet-analysis, portfolio-check, smart-money-signals, new-token-screening, wallet-monitor, INDEX/TEMPLATE).
-- `meta/AGENTS.md` — operating lessons and conventions accumulated while running this arsenal (submission rules, evidence standards, FCFS rules, video standards).
+- `skills/` — 176 custom skill folders (179 entries incl. `SKILL-ROUTING.md`, the full-arsenal routing map). Each skill is a folder with `SKILL.md` (+ supporting files).
+- `meta/AGENTS.md` — operating lessons and conventions accumulated while running this arsenal (submission rules, evidence standards, FCFS rules).
 
 ## How the skills are organised
 
