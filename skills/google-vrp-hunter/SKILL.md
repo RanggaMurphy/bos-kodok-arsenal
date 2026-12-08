@@ -17,7 +17,7 @@ verbatim AI-policy quote, lab-verify before drafting, discovery timestamps,
 latest-audit check) lives in the four web-facing skills and applies here in
 full.
 
-Standing researcher facts: Bughunters profile **Ipik Juliantomo**,
+Standing researcher facts: Bughunters profile **[legal name redacted]**,
 bounty mailbox **bebekanjing094@gmail.com** (all Google issue mail lands
 there; check it manually while active — the daily-summary cron is paused).
 Google AI VRP: closed by refusal 11 Nov 2026; **REOPENED by the owner's
@@ -111,7 +111,7 @@ a panel question requires it. (Full records:
 `~/workspace/google-classic-vrp-pass/appsheet/RUN_SHEET.md`,
 `~/workspace/google-cloud-vrp-pass/LAB.md`.)
 
-### Looker Studio (owner A = bebeka235982@gmail.com)
+### Looker Studio (owner A = lab-account-a@redacted.example)
 - Sheet **LS-CANARY-A** `1qMCu1BbxNC8PDw5aUml6H1G02UPHEb3gTCFXcYfZBGA` —
   canary dataset (rows CANARY-PUB-001/002, CANARY-PRIV-001..003), private
   to A, never shared.
@@ -141,7 +141,7 @@ a panel question requires it. (Full records:
 
 ### Cloud VRP lab (preserve intact)
 - Project **msobb-cloudvrp-lab-a** (number `328340656524`), owner A; B
-  (bebekkntl90@gmail.com) = Viewer. Baseline IAM policy = exactly those
+  (lab-account-b@redacted.example) = Viewer. Baseline IAM policy = exactly those
   two bindings (etag `BwZgDzWm1sI=` at the 12 Nov close) — any drift from
   that baseline must be explained before new probes run.
 - Canary service accounts `msobb-canary@` and `msobb-canary2@`
@@ -150,10 +150,10 @@ a panel question requires it. (Full records:
 
 ## Test identities and the canary method
 
-- **A (owner/author)** = bebeka235982@gmail.com — browser profile
-  "VRP Test A". **B (collaborator/attacker)** = bebekkntl90@gmail.com —
+- **A (owner/author)** = lab-account-a@redacted.example — browser profile
+  "VRP Test A". **B (collaborator/attacker)** = lab-account-b@redacted.example —
   profile "VRP Test B". **C (outsider, Cloud + AppSheet chains)** =
-  topglobalbebek@gmail.com, zero relationship to A/B.
+  lab-account-c@redacted.example, zero relationship to A/B.
 - Browser sessions for A/B historically **do not survive overnight** —
   plan sittings so sign-in (researcher, via takeover) and the decisive
   checks land in the same session; verdict evidence that arrives by mail

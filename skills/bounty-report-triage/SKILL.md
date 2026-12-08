@@ -346,7 +346,7 @@ engineer's ticket. Your first paragraph is what reaches the decider.
   hinted, or spilled anywhere until verdict/fix — a leak can void the
   report. Methods may be shared; the specific unfixed finding may not.
 - **Researcher name:** without KYC use "Rangga Murphy"; with KYC use
-  "Ipik Juliantomo". Settle which applies BEFORE the draft is written —
+  "[legal name redacted]". Settle which applies BEFORE the draft is written —
   it appears in the report header and the platform profile.
 
 ## Human-pass checklist — filing prose (added 2026-11-19)

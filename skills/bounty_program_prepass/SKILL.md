@@ -28,7 +28,7 @@ Gate checklist, deepened in Round 4 (2026-11-14) with a kill-pattern corpus buil
 
 - Check the fee gate on the **specific program's** page, never at platform level. Worked example — Immunefi (verified 14 Nov 2026): pay-to-submit is per-program, and each program page carries its own "Pay to Submit" field (Cosmos and Lombard charge a non-refundable USDC fee from a verified wallet; MagpieXYZ is free). A platform-wide assumption is wrong in both directions. A paid field on the target program = blocker, per the house rule; a free field = proceed. Note any fee-credit scheme (Immunefi Credits, from 2 Nov 2026, refund the fee as credit for valid reports including duplicates and private known issues) — it softens the cost of a paid program but does not lift the house blocker.
 
-- Record which researcher name the program context requires: **"Rangga Murphy"** where there is no KYC, **"Ipik Juliantomo"** where KYC applies (house rule, 12 Nov 2026). Get this wrong and attribution or payout paperwork breaks later.
+- Record which researcher name the program context requires: **"Rangga Murphy"** where there is no KYC, **"[legal name redacted]"** where KYC applies (house rule, 12 Nov 2026). Get this wrong and attribution or payout paperwork breaks later.
 
 - Verify the payout rail can actually reach the researcher (Indonesia) from the official source — e.g. the rail's supported-recipient country list — and record it. Where the rail is unpublished (Telegram: no rail stated anywhere official), record UNVERIFIED and treat the first payout as the proof point: that caps the verdict at GO-WITH-CONDITIONS and argues for one solid first report rather than a batch.
 
